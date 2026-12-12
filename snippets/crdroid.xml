@@ -262,6 +262,14 @@
     remote="crdroid"
     revision="17.0" />
 
+<remove-project name="LineageOS/android_system_security" />
+<project
+    path="system/security"
+    name="android_system_security"
+    groups="pdk"
+    remote="crdroid"
+    revision="17.0" />
+
 <remove-project name="LineageOS/android_system_sepolicy" />
 <project
     path="system/sepolicy"
