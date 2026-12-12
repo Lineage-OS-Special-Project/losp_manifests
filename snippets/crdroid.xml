@@ -155,12 +155,6 @@
     remote="crdroid"
     revision="17.0" />
 
-<project 
-    path="packages/apps/LMOFreeform" 
-    name="android_packages_apps_LMOFreeform" 
-    remote="crdroid" 
-    revision="17.0" />
-
 <remove-project name="LineageOS/android_packages_apps_Messaging" />
 <project 
     path="packages/apps/Messaging" 

@@ -85,6 +85,12 @@
          revision="17.0" />
 
 <project
+    path="packages/apps/LMOFreeform"
+    name="android_packages_apps_LMOFreeform"
+    remote="losp"
+    revision="17.0" />
+
+<project
     path="packages/apps/OmniStyle"
     name="crdroid_packages_apps_OmniStyle"
     remote="losp"
