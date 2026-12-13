@@ -46,6 +46,14 @@
     revision="17.0"
     groups="pdk" />
 
+<remove-project name="platform/external/rust/crates/openssl" />
+<project
+    path="external/rust/crates/openssl"
+    name="android_external_rust_crates_openssl"
+    groups="pdk"
+    remote="crdroid"
+    revision="17.0" />
+
 <project
     path="external/FadingEdgeLayout"
     name="android_external_FadingEdgeLayout"
