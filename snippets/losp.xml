@@ -159,4 +159,10 @@
     name="android_vendor_pixel-style"
     remote="losp"
     revision="cnb" />
+
+<project
+    path="vendor/losp-lens"
+    name="android_vendor_losp-lens"
+    remote="losp"
+    revision="cnb" />
 </manifest>
