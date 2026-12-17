@@ -165,4 +165,10 @@
     name="android_vendor_losp-lens"
     remote="losp"
     revision="cnb" />
+
+<project
+    path="vendor/losp-apps"
+    name="android_vendor_losp-apps"
+    remote="losp"
+    revision="17.0" />
 </manifest>
