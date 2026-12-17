@@ -84,6 +84,11 @@
          remote="losp"
          revision="17.0" />
 
+<project path="packages/apps/Sandbox"
+         name="android_packages_apps_Sandbox"
+         remote="losp"
+         revision="17.0" />
+
 <project
     path="packages/apps/LMOFreeform"
     name="android_packages_apps_LMOFreeform"
