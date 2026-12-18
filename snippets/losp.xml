@@ -224,4 +224,10 @@
     revision="lineage-24.2"
     groups="pdk-cw-fs,pdk-fs" />
 
+<project
+    path="packages/apps/GameSpace"
+    name="crdroid_packages_apps_GameSpace"
+    remote="losp"
+    revision="17.0" />
+
 </manifest>
