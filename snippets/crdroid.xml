@@ -54,6 +54,12 @@
     remote="crdroid"
     revision="17.0" />
 
+<project path="external/skia"
+    name="android_external_skia"
+    groups="pdk,qcom_msm8x26"
+    remote="crdroid"
+    revision="17.0" />
+
 <project
     path="external/FadingEdgeLayout"
     name="android_external_FadingEdgeLayout"
