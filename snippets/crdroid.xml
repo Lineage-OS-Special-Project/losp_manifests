@@ -195,13 +195,6 @@
     revision="17.0"
     groups="pdk-fs,sysui-studio" />
 
-<remove-project name="LineageOS/android_packages_inputmethods_LatinIME" />
-<project
-    path="packages/inputmethods/LatinIME"
-    name="android_packages_inputmethods_LatinIME"
-    groups="pdk-fs"
-    remote="crdroid" />
-
 <remove-project name="LineageOS/android_packages_modules_Bluetooth" />
 <project
     path="packages/modules/Bluetooth"
@@ -209,22 +202,6 @@
     remote="crdroid"
     revision="17.0"
     groups="pdk" />
-
-<remove-project name="LineageOS/android_packages_modules_Connectivity" />
-<project
-    path="packages/modules/Connectivity"
-    name="android_packages_modules_Connectivity"
-    remote="crdroid"
-    revision="17.0"
-    groups="pdk-cw-fs,pdk-fs" />
-
-<remove-project name="LineageOS/android_packages_modules_Permission" />
-<project
-    path="packages/modules/Permission"
-    name="android_packages_modules_Permission"
-    remote="crdroid"
-    revision="17.0"
-    groups="pdk-cw-fs,pdk-fs" />
 
 <remove-project name="LineageOS/android_packages_modules_Wifi" />
 <project
@@ -270,14 +247,6 @@
 <project
     path="system/security"
     name="android_system_security"
-    groups="pdk"
-    remote="crdroid"
-    revision="17.0" />
-
-<remove-project name="LineageOS/android_system_sepolicy" />
-<project
-    path="system/sepolicy"
-    name="android_system_sepolicy"
     groups="pdk"
     remote="crdroid"
     revision="17.0" />

@@ -176,4 +176,52 @@
     name="android_vendor_losp-apps"
     remote="losp"
     revision="17.0" />
+<remove-project name="LineageOS/android_system_sepolicy" />
+<project
+    path="system/sepolicy"
+    name="crdroid_system_sepolicy"
+    remote="losp"
+    revision="17.0"
+    groups="pdk" />
+
+<remove-project name="LineageOS/android_packages_modules_Connectivity" />
+<project
+    path="packages/modules/Connectivity"
+    name="crdroid_packages_modules_Connectivity"
+    remote="losp"
+    revision="17.0"
+    groups="pdk-cw-fs,pdk-fs" />
+
+<remove-project name="LineageOS/android_packages_modules_Permission" />
+<project
+    path="packages/modules/Permission"
+    name="crdroid_packages_modules_Permission"
+    remote="losp"
+    revision="17.0"
+    groups="pdk-cw-fs,pdk-fs" />
+
+<remove-project name="LineageOS/android_packages_inputmethods_LatinIME" />
+<project
+    path="packages/inputmethods/LatinIME"
+    name="crdroid_packages_inputmethods_LatinIME"
+    remote="losp"
+    revision="17.0"
+    groups="pdk-fs" />
+
+<remove-project name="LineageOS/android_packages_apps_Contacts" />
+<project
+    path="packages/apps/Contacts"
+    name="android_packages_apps_Contacts"
+    remote="losp"
+    revision="lineage-24.2"
+    groups="pdk-fs" />
+
+<remove-project name="platform/packages/modules/NetworkStack" />
+<project
+    path="packages/modules/NetworkStack"
+    name="android_packages_modules_NetworkStack"
+    remote="losp"
+    revision="lineage-24.2"
+    groups="pdk-cw-fs,pdk-fs" />
+
 </manifest>
