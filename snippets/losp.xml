@@ -232,6 +232,9 @@
 
 <!-- Sandboxed Google Play (GrapheneOS GmsCompat) -->
 
+<remote name="grapheneos"
+        fetch="https://github.com/GrapheneOS" />
+
 <remove-project name="LineageOS/android_art" />
 <project
     path="art"
@@ -316,40 +319,40 @@
 <project
     path="packages/modules/AppSearch"
     name="platform_packages_modules_AppSearch"
-    remote="losp"
-    revision="17.0"
+    remote="grapheneos"
+    revision="17"
     groups="pdk" />
 
 <remove-project name="platform/packages/modules/ConfigInfrastructure" />
 <project
     path="packages/modules/ConfigInfrastructure"
     name="platform_packages_modules_ConfigInfrastructure"
-    remote="losp"
-    revision="17.0"
+    remote="grapheneos"
+    revision="17"
     groups="pdk-cw-fs,pdk-fs" />
 
 <remove-project name="platform/packages/modules/StatsD" />
 <project
     path="packages/modules/StatsD"
     name="platform_packages_modules_StatsD"
-    remote="losp"
-    revision="17.0"
+    remote="grapheneos"
+    revision="17"
     groups="pdk-cw-fs,pdk-fs" />
 
 <remove-project name="platform/system/tools/aidl" />
 <project
     path="system/tools/aidl"
     name="platform_system_tools_aidl"
-    remote="losp"
-    revision="17.0"
+    remote="grapheneos"
+    revision="17"
     groups="pdk" />
 
 <remove-project name="platform/tools/metalava" />
 <project
     path="tools/metalava"
     name="platform_tools_metalava"
-    remote="losp"
-    revision="17.0"
+    remote="grapheneos"
+    revision="17"
     groups="pdk,tools" />
 
 <project
@@ -357,9 +360,6 @@
     name="platform_packages_apps_GmsCompat"
     remote="losp"
     revision="17.0" />
-
-<remote name="grapheneos"
-        fetch="https://github.com/GrapheneOS" />
 
 <project
     path="packages/apps/AppCompatConfig"
