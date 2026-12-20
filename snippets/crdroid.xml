@@ -15,22 +15,6 @@
 
 <!-- Direct crDroid repos used unchanged by LOSP -->
 
-<remove-project name="LineageOS/android_art" />
-<project
-    path="art"
-    name="android_art"
-    groups="pdk"
-    remote="crdroid"
-    revision="17.0" />
-
-<remove-project name="LineageOS/android_bionic" />
-<project
-    path="bionic"
-    name="android_bionic"
-    groups="pdk"
-    remote="crdroid"
-    revision="17.0" />
-
 <remove-project name="LineageOS/android_device_lineage_sepolicy" />
 <project
     path="device/lineage/sepolicy"
@@ -90,26 +74,10 @@
     remote="crdroid"
     revision="17.0" />
 
-<remove-project name="LineageOS/android_frameworks_native" />
-<project
-    path="frameworks/native"
-    name="android_frameworks_native"
-    remote="crdroid"
-    revision="17.0"
-    groups="pdk" />
-
 <remove-project name="platform/frameworks/opt/net/wifi" />
 <project
     path="frameworks/opt/net/wifi"
     name="android_frameworks_opt_net_wifi"
-    groups="pdk,sysui-studio"
-    remote="crdroid"
-    revision="17.0" />
-
-<remove-project name="LineageOS/android_frameworks_opt_telephony" />
-<project
-    path="frameworks/opt/telephony"
-    name="android_frameworks_opt_telephony"
     groups="pdk,sysui-studio"
     remote="crdroid"
     revision="17.0" />
@@ -194,22 +162,6 @@
     remote="crdroid"
     revision="17.0"
     groups="pdk-fs,sysui-studio" />
-
-<remove-project name="LineageOS/android_packages_modules_Bluetooth" />
-<project
-    path="packages/modules/Bluetooth"
-    name="android_packages_modules_Bluetooth"
-    remote="crdroid"
-    revision="17.0"
-    groups="pdk" />
-
-<remove-project name="LineageOS/android_packages_modules_Wifi" />
-<project
-    path="packages/modules/Wifi"
-    name="android_packages_modules_Wifi"
-    groups="pdk-cw-fs,pdk-fs,sysui-studio"
-    remote="crdroid"
-    revision="17.0" />
 
 <remove-project name="LineageOS/android_packages_services_Telecomm" />
 <project
